@@ -1,0 +1,77 @@
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f0f2f0;
+}
+
+.nav-link {
+    position: relative;
+    font-weight: 500;
+    transition: .3s;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: #ffc107;
+    transition: .3s;
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+.nav-link:hover {
+    transform: translateY(-2px);
+}
+.nav-link.active {
+    color: #ffc107 !important;
+    font-weight: 700;
+}
+
+.card-sosmed {
+    transition: .3s;
+    border: none;
+    color: #fff;
+}
+.card-sosmed:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 30px rgba(0,0,0,.3);
+}
+.card-sosmed .btn-outline-light {
+    border-width: 2px;
+    font-weight: 600;
+}
+.bg-youtube  { background: #FF0000; }
+.bg-instagram { background: #d63d38; }
+.bg-tiktok   { background: #111111; }
+
+.hero{
+    background:linear-gradient(135deg,#38393a,rgb(70, 18, 18));
+    color:rgb(255, 153, 0);
+    padding:120px 0;
+}
+
+.hero h1{
+    font-size:55px;
+    font-weight:bold;
+}
+
+.card{
+    transition:.3s;
+    border:none;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+img{
+    border-radius:15px;
+}
+
+footer{
+    font-size:15px;
+}
